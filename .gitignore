@@ -25,3 +25,9 @@ pids
 
 # Dependency directories
 node_modules/
+
+.build/
+*.dSYM/
+*.exe
+*.o
+*.out
